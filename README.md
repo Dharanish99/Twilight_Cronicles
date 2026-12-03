@@ -1,5 +1,7 @@
 # Twilight Chronicles
 
+[**Documentation index**](docs/README.md)
+
 Twilight Chronicles is a two-player conversation game. The Next.js web app is in `apps/web`; the authoritative Socket.IO game server is in `apps/realtime`; shared event and room contracts are in `packages/shared-types`; and the published question deck is in `packages/content/seed-questions.json`.
 
 ## Local development
